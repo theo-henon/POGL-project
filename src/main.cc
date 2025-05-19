@@ -1,7 +1,10 @@
 #include <iostream>
 
+#include "matrix_4.hh"
+
 int main()
 {
-    std::cout << "Hello World!\n";
+    std::cout << pogl::Matrix4::identity() << std::endl;
+
     return 0;
 }
